@@ -1,0 +1,38 @@
+2025-08-17 22:33:10,955 - src.app - INFO - Initializing Payload Generator Application
+2025-08-17 22:33:11,138 - src.app - INFO - Application initialized successfully
+2025-08-17 22:33:11,138 - src.app - INFO - Starting application
+2025-08-17 22:33:11,139 - src.app - INFO - Creating main interface
+2025-08-17 22:33:11,148 - src.app - INFO - Main interface created
+2025-08-17 22:33:22,869 - src.app - INFO - Application terminated
+2025-08-17 22:58:49,287 - src.app - INFO - Initializing Payload Generator Application
+2025-08-17 22:58:49,927 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-17 22:58:49,928 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-17 22:58:49,928 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-17 22:58:49,929 - src.app - INFO - Payload engine initialized
+2025-08-17 22:58:49,930 - src.ui.ui_manager - INFO - UI Manager initialized
+2025-08-17 22:58:49,930 - src.app - INFO - UI manager initialized
+2025-08-17 22:58:49,931 - src.app - INFO - Application initialized successfully
+2025-08-17 22:58:49,931 - src.app - INFO - Starting application
+2025-08-17 22:58:49,931 - src.app - INFO - Creating main interface
+2025-08-17 22:58:49,933 - src.ui.ui_manager - INFO - Creating main interface layout
+2025-08-17 22:58:49,941 - src.ui.ui_manager - INFO - Creating category buttons
+2025-08-17 22:58:49,951 - src.ui.ui_manager - INFO - Category buttons created
+2025-08-17 22:58:49,953 - src.ui.ui_manager - INFO - Creating customization panel
+2025-08-17 22:58:49,988 - src.ui.ui_manager - INFO - Customization panel created
+2025-08-17 22:58:49,989 - src.ui.ui_manager - INFO - Creating results area
+2025-08-17 22:58:50,011 - src.ui.ui_manager - INFO - Results area created
+2025-08-17 22:58:50,011 - src.ui.ui_manager - INFO - Main interface created successfully
+2025-08-17 22:58:50,012 - src.app - INFO - Main interface created successfully
+2025-08-17 22:59:02,969 - src.ui.ui_manager - INFO - Category button clicked: broken_access_control
+2025-08-17 22:59:02,975 - src.app - INFO - Category selected: broken_access_control
+2025-08-17 22:59:02,976 - src.payload_engine - INFO - Generating payloads - Category: broken_access_control, Intensity: medium
+2025-08-17 22:59:02,977 - src.generators.base_generator.broken_access_control - INFO - Initialized broken_access_control generator
+2025-08-17 22:59:02,978 - src.generators.base_generator.broken_access_control - INFO - Generating broken access control payloads - Intensity: medium
+2025-08-17 22:59:02,980 - src.generators.base_generator.broken_access_control - INFO - Generated 40 payloads for broken_access_control
+2025-08-17 22:59:02,981 - src.generators.base_generator.broken_access_control - INFO - Intensity: medium
+2025-08-17 22:59:02,983 - src.generators.base_generator.broken_access_control - INFO - Custom parameters provided: False
+2025-08-17 22:59:02,984 - src.payload_engine - INFO - Successfully generated 40 payloads in 0.01s
+2025-08-17 22:59:02,985 - src.ui.ui_manager - INFO - Updating results display with 40 payloads
+2025-08-17 22:59:03,029 - src.ui.ui_manager - INFO - Results display updated
+2025-08-17 22:59:03,029 - src.app - INFO - Generated 40 payloads for broken_access_control
+2025-08-17 22:59:16,521 - src.app - INFO - Application terminated

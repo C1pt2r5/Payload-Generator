@@ -1,0 +1,376 @@
+2025-08-17 23:05:09 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-17 23:05:09 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-17 23:05:09 - src.logging_config - INFO - ============================================================
+2025-08-17 23:05:09 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-17 23:05:09 - src.logging_config - INFO - Start time: 2025-08-17 23:05:09
+2025-08-17 23:05:09 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-17 23:05:09 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-17 23:05:09 - src.logging_config - INFO - ============================================================
+2025-08-17 23:05:09 - src.app - INFO - Initializing Payload Generator Application
+2025-08-17 23:05:09 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-17 23:05:09 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-17 23:05:09 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-17 23:07:07 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-17 23:07:07 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-17 23:07:07 - src.logging_config - INFO - ============================================================
+2025-08-17 23:07:07 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-17 23:07:07 - src.logging_config - INFO - Start time: 2025-08-17 23:07:07
+2025-08-17 23:07:07 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-17 23:07:07 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-17 23:07:07 - src.logging_config - INFO - ============================================================
+2025-08-17 23:07:07 - src.app - INFO - Initializing Payload Generator Application
+2025-08-17 23:07:07 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-17 23:07:07 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-17 23:07:07 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-17 23:07:07 - src.app - ERROR - Failed to initialize payload engine: 'PayloadGeneratorLogger' object has no attribute 'info'
+2025-08-17 23:07:35 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-17 23:07:35 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-17 23:07:35 - src.logging_config - INFO - ============================================================
+2025-08-17 23:07:35 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-17 23:07:35 - src.logging_config - INFO - Start time: 2025-08-17 23:07:35
+2025-08-17 23:07:35 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-17 23:07:35 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-17 23:07:35 - src.logging_config - INFO - ============================================================
+2025-08-17 23:07:35 - src.app - INFO - Initializing Payload Generator Application
+2025-08-17 23:07:35 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-17 23:07:35 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-17 23:07:35 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-17 23:07:35 - src.app - INFO - Payload engine initialized
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - UI Manager initialized
+2025-08-17 23:07:35 - src.app - INFO - UI manager initialized
+2025-08-17 23:07:35 - src.app - INFO - Application initialized successfully
+2025-08-17 23:07:35 - src.app - INFO - Starting application
+2025-08-17 23:07:35 - src.app - INFO - Creating main interface
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Creating main interface layout
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Main interface created successfully
+2025-08-17 23:07:35 - src.app - INFO - Main interface created successfully
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Creating category buttons
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Category buttons created
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Creating customization panel
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Customization panel created
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Creating results area
+2025-08-17 23:07:35 - src.ui.ui_manager - INFO - Results area created
+2025-08-17 23:07:40 - src.ui.ui_manager - INFO - Intensity changed to: advanced
+2025-08-17 23:07:40 - src.app - INFO - Intensity changed to: advanced
+2025-08-17 23:07:41 - src.ui.ui_manager - INFO - Category button clicked: access_bypass
+2025-08-17 23:07:41 - src.app - INFO - Category selected: access_bypass
+2025-08-17 23:07:41 - src.payload_engine - INFO - Generating payloads - Category: access_bypass, Intensity: advanced
+2025-08-17 23:07:41 - src.generators.base_generator.access_bypass - INFO - Initialized access_bypass generator
+2025-08-17 23:07:41 - src.generators.base_generator.access_bypass - INFO - Generating access bypass payloads - Intensity: advanced
+2025-08-17 23:07:41 - src.generators.base_generator.access_bypass - INFO - Generated 90 payloads for access_bypass
+2025-08-17 23:07:41 - src.generators.base_generator.access_bypass - INFO - Intensity: advanced
+2025-08-17 23:07:41 - src.generators.base_generator.access_bypass - INFO - Custom parameters provided: False
+2025-08-17 23:07:41 - src.payload_engine - INFO - Successfully generated 90 payloads in 0.00s
+2025-08-17 23:07:41 - src.ui.ui_manager - INFO - Updating results display with 90 payloads
+2025-08-17 23:07:41 - src.ui.ui_manager - INFO - Results display updated
+2025-08-17 23:07:41 - src.app - INFO - Generated 90 payloads for access_bypass
+2025-08-17 23:08:11 - src.logging_config - INFO - ============================================================
+2025-08-17 23:08:11 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION TERMINATED
+2025-08-17 23:08:11 - src.logging_config - INFO - End time: 2025-08-17 23:08:11
+2025-08-17 23:08:11 - src.logging_config - INFO - ============================================================
+2025-08-17 23:08:35 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-17 23:08:35 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-17 23:08:35 - src.logging_config - INFO - ============================================================
+2025-08-17 23:08:35 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-17 23:08:35 - src.logging_config - INFO - Start time: 2025-08-17 23:08:35
+2025-08-17 23:08:35 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-17 23:08:35 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-17 23:08:35 - src.logging_config - INFO - ============================================================
+2025-08-17 23:08:35 - src.app - INFO - Initializing Payload Generator Application
+2025-08-17 23:08:35 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-17 23:08:35 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-17 23:08:35 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-17 23:08:35 - src.app - INFO - Payload engine initialized
+2025-08-17 23:08:35 - src.ui.ui_manager - INFO - UI Manager initialized
+2025-08-17 23:08:35 - src.app - INFO - UI manager initialized
+2025-08-17 23:08:35 - src.app - INFO - Application initialized successfully
+2025-08-17 23:08:35 - src.app - INFO - Category selected: sql_injection
+2025-08-17 23:08:35 - src.payload_engine - INFO - Generating payloads - Category: sql_injection, Intensity: medium
+2025-08-17 23:08:35 - src.generators.base_generator.sql_injection - INFO - Initialized sql_injection generator
+2025-08-17 23:08:35 - src.generators.base_generator.sql_injection - INFO - Generating SQL injection payloads - Intensity: medium
+2025-08-17 23:08:35 - src.generators.base_generator.sql_injection - INFO - Generated 80 payloads for sql_injection
+2025-08-17 23:08:35 - src.generators.base_generator.sql_injection - INFO - Intensity: medium
+2025-08-17 23:08:35 - src.generators.base_generator.sql_injection - INFO - Custom parameters provided: False
+2025-08-17 23:08:35 - src.payload_engine - INFO - Successfully generated 80 payloads in 0.00s
+2025-08-17 23:08:35 - src.ui.ui_manager - INFO - Updating results display with 80 payloads
+2025-08-17 23:08:35 - src.app - ERROR - Unexpected error generating payloads for sql_injection: 'NoneType' object has no attribute 'config'
+Traceback (most recent call last):
+  File "F:\Users\TOOL\src\app.py", line 109, in handle_category_selection
+    self.ui_manager.update_result_display(self.generated_payloads)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 333, in update_result_display
+    self._clear_results_efficiently()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 347, in _clear_results_efficiently
+    self.results_text.config(state='normal')
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'config'
+2025-08-17 23:08:35 - src.ui.ui_manager - ERROR - Showing error dialog: Payload Generation Error - Unexpected error generating payloads for sql_injection: 'NoneType' object has no attribute 'config'
+2025-08-17 23:08:42 - src.app - INFO - Category selected: xss
+2025-08-17 23:08:42 - src.payload_engine - INFO - Generating payloads - Category: xss, Intensity: medium
+2025-08-17 23:08:42 - src.generators.base_generator.xss - INFO - Initialized xss generator
+2025-08-17 23:08:42 - src.generators.base_generator.xss - INFO - Generating XSS payloads - Intensity: medium
+2025-08-17 23:08:42 - src.generators.base_generator.xss - INFO - Generated 80 payloads for xss
+2025-08-17 23:08:42 - src.generators.base_generator.xss - INFO - Intensity: medium
+2025-08-17 23:08:42 - src.generators.base_generator.xss - INFO - Custom parameters provided: False
+2025-08-17 23:08:42 - src.payload_engine - INFO - Successfully generated 80 payloads in 0.00s
+2025-08-17 23:08:42 - src.ui.ui_manager - INFO - Updating results display with 80 payloads
+2025-08-17 23:08:42 - src.app - ERROR - Unexpected error generating payloads for xss: 'NoneType' object has no attribute 'config'
+Traceback (most recent call last):
+  File "F:\Users\TOOL\src\app.py", line 109, in handle_category_selection
+    self.ui_manager.update_result_display(self.generated_payloads)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 333, in update_result_display
+    self._clear_results_efficiently()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 347, in _clear_results_efficiently
+    self.results_text.config(state='normal')
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'config'
+2025-08-17 23:08:42 - src.ui.ui_manager - ERROR - Showing error dialog: Payload Generation Error - Unexpected error generating payloads for xss: 'NoneType' object has no attribute 'config'
+2025-08-17 23:08:44 - src.app - INFO - Intensity changed to: basic
+2025-08-17 23:08:44 - src.app - INFO - Category selected: access_bypass
+2025-08-17 23:08:44 - src.payload_engine - INFO - Generating payloads - Category: access_bypass, Intensity: basic
+2025-08-17 23:08:44 - src.generators.base_generator.access_bypass - INFO - Initialized access_bypass generator
+2025-08-17 23:08:44 - src.generators.base_generator.access_bypass - INFO - Generating access bypass payloads - Intensity: basic
+2025-08-17 23:08:44 - src.generators.base_generator.access_bypass - INFO - Generated 30 payloads for access_bypass
+2025-08-17 23:08:44 - src.generators.base_generator.access_bypass - INFO - Intensity: basic
+2025-08-17 23:08:44 - src.generators.base_generator.access_bypass - INFO - Custom parameters provided: False
+2025-08-17 23:08:44 - src.payload_engine - INFO - Successfully generated 30 payloads in 0.00s
+2025-08-17 23:08:44 - src.ui.ui_manager - INFO - Updating results display with 30 payloads
+2025-08-17 23:08:44 - src.app - ERROR - Unexpected error generating payloads for access_bypass: 'NoneType' object has no attribute 'config'
+Traceback (most recent call last):
+  File "F:\Users\TOOL\src\app.py", line 109, in handle_category_selection
+    self.ui_manager.update_result_display(self.generated_payloads)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 333, in update_result_display
+    self._clear_results_efficiently()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 347, in _clear_results_efficiently
+    self.results_text.config(state='normal')
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'config'
+2025-08-17 23:08:44 - src.ui.ui_manager - ERROR - Showing error dialog: Payload Generation Error - Unexpected error generating payloads for access_bypass: 'NoneType' object has no attribute 'config'
+2025-08-17 23:55:43 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-17 23:55:43 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-17 23:55:43 - src.logging_config - INFO - ============================================================
+2025-08-17 23:55:43 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-17 23:55:43 - src.logging_config - INFO - Start time: 2025-08-17 23:55:43
+2025-08-17 23:55:43 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-17 23:55:43 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-17 23:55:43 - src.logging_config - INFO - ============================================================
+2025-08-17 23:55:43 - src.app - INFO - Initializing Payload Generator Application
+2025-08-17 23:55:43 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-17 23:55:43 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-17 23:55:43 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-17 23:55:43 - src.app - INFO - Payload engine initialized
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - UI Manager initialized
+2025-08-17 23:55:43 - src.app - INFO - UI manager initialized
+2025-08-17 23:55:43 - src.app - INFO - Application initialized successfully
+2025-08-17 23:55:43 - src.app - INFO - Starting application
+2025-08-17 23:55:43 - src.app - INFO - Creating main interface
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Creating main interface layout
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Main interface created successfully
+2025-08-17 23:55:43 - src.app - INFO - Main interface created successfully
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Creating category buttons
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Category buttons created
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Creating customization panel
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Customization panel created
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Creating results area
+2025-08-17 23:55:43 - src.ui.ui_manager - INFO - Results area created
+2025-08-17 23:55:46 - src.ui.ui_manager - INFO - Intensity changed to: advanced
+2025-08-17 23:55:46 - src.app - INFO - Intensity changed to: advanced
+2025-08-17 23:55:49 - src.ui.ui_manager - INFO - Category button clicked: owasp_top10
+2025-08-17 23:55:49 - src.app - INFO - Category selected: owasp_top10
+2025-08-17 23:55:49 - src.payload_engine - INFO - Generating payloads - Category: owasp_top10, Intensity: advanced
+2025-08-17 23:55:49 - src.generators.base_generator.owasp_top10 - INFO - Initialized owasp_top10 generator
+2025-08-17 23:55:49 - src.generators.base_generator.owasp_top10 - INFO - Generating OWASP Top 10 payloads - Intensity: advanced
+2025-08-17 23:55:49 - src.generators.base_generator.owasp_top10 - INFO - Generated 210 payloads for owasp_top10
+2025-08-17 23:55:49 - src.generators.base_generator.owasp_top10 - INFO - Intensity: advanced
+2025-08-17 23:55:49 - src.generators.base_generator.owasp_top10 - INFO - Custom parameters provided: False
+2025-08-17 23:55:49 - src.payload_engine - INFO - Successfully generated 210 payloads in 0.01s
+2025-08-17 23:55:49 - src.ui.ui_manager - INFO - Updating results display with 210 payloads
+2025-08-17 23:55:49 - src.ui.ui_manager - INFO - Results display updated
+2025-08-17 23:55:49 - src.app - INFO - Generated 210 payloads for owasp_top10
+2025-08-17 23:56:05 - src.logging_config - INFO - ============================================================
+2025-08-17 23:56:05 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION TERMINATED
+2025-08-17 23:56:05 - src.logging_config - INFO - End time: 2025-08-17 23:56:05
+2025-08-17 23:56:05 - src.logging_config - INFO - ============================================================
+2025-08-18 00:02:39 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-18 00:02:39 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-18 00:02:39 - src.logging_config - INFO - ============================================================
+2025-08-18 00:02:39 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-18 00:02:39 - src.logging_config - INFO - Start time: 2025-08-18 00:02:39
+2025-08-18 00:02:39 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-18 00:02:39 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-18 00:02:39 - src.logging_config - INFO - ============================================================
+2025-08-18 00:02:39 - src.app - INFO - Initializing Payload Generator Application
+2025-08-18 00:02:39 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-18 00:02:39 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-18 00:02:39 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-18 00:02:39 - src.app - INFO - Payload engine initialized
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - UI Manager initialized
+2025-08-18 00:02:39 - src.app - INFO - UI manager initialized
+2025-08-18 00:02:39 - src.app - INFO - Application initialized successfully
+2025-08-18 00:02:39 - src.app - INFO - Starting application
+2025-08-18 00:02:39 - src.app - INFO - Creating main interface
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Creating main interface layout
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Main interface created successfully
+2025-08-18 00:02:39 - src.app - INFO - Main interface created successfully
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Creating URL input section
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - URL input section created
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Creating category buttons
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Category buttons created
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Creating customization panel
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Customization panel created
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Creating results area
+2025-08-18 00:02:39 - src.ui.ui_manager - INFO - Results area created
+2025-08-18 00:02:56 - src.ui.ui_manager - INFO - Intensity changed to: advanced
+2025-08-18 00:02:56 - src.app - INFO - Intensity changed to: advanced
+2025-08-18 00:02:58 - src.ui.ui_manager - INFO - Category button clicked: access_bypass
+2025-08-18 00:02:58 - src.app - INFO - Category selected: access_bypass
+2025-08-18 00:02:58 - src.payload_engine - INFO - Generating payloads - Category: access_bypass, Intensity: advanced
+2025-08-18 00:02:58 - src.generators.base_generator.access_bypass - INFO - Initialized access_bypass generator
+2025-08-18 00:02:58 - src.generators.base_generator.access_bypass - INFO - Generating access bypass payloads - Intensity: advanced
+2025-08-18 00:02:58 - src.generators.base_generator.access_bypass - INFO - Generated 90 payloads for access_bypass
+2025-08-18 00:02:58 - src.generators.base_generator.access_bypass - INFO - Intensity: advanced
+2025-08-18 00:02:58 - src.generators.base_generator.access_bypass - INFO - Custom parameters provided: False
+2025-08-18 00:02:58 - src.payload_engine - INFO - Successfully generated 90 payloads in 0.00s
+2025-08-18 00:02:58 - src.ui.ui_manager - INFO - Updating results display with 90 payloads
+2025-08-18 00:02:58 - src.ui.ui_manager - INFO - Results display updated
+2025-08-18 00:02:58 - src.app - INFO - Generated 90 payloads for access_bypass
+2025-08-18 00:04:18 - src.logging_config - INFO - ============================================================
+2025-08-18 00:04:18 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION TERMINATED
+2025-08-18 00:04:18 - src.logging_config - INFO - End time: 2025-08-18 00:04:18
+2025-08-18 00:04:18 - src.logging_config - INFO - ============================================================
+2025-08-18 00:05:43 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-18 00:05:43 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-18 00:05:43 - src.logging_config - INFO - ============================================================
+2025-08-18 00:05:43 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-18 00:05:43 - src.logging_config - INFO - Start time: 2025-08-18 00:05:43
+2025-08-18 00:05:43 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-18 00:05:43 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-18 00:05:43 - src.logging_config - INFO - ============================================================
+2025-08-18 00:05:43 - src.app - INFO - Initializing Payload Generator Application
+2025-08-18 00:05:43 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-18 00:05:43 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-18 00:05:43 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-18 00:05:43 - src.app - INFO - Payload engine initialized
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - UI Manager initialized
+2025-08-18 00:05:43 - src.app - INFO - UI manager initialized
+2025-08-18 00:05:43 - src.app - INFO - Application initialized successfully
+2025-08-18 00:05:43 - src.app - INFO - Starting application
+2025-08-18 00:05:43 - src.app - INFO - Creating main interface
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Creating main interface layout
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Main interface created successfully
+2025-08-18 00:05:43 - src.app - INFO - Main interface created successfully
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Creating URL input section
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - URL input section created
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Creating category buttons
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Category buttons created
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Creating customization panel
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Customization panel created
+2025-08-18 00:05:43 - src.ui.ui_manager - INFO - Creating results area
+2025-08-18 00:05:46 - src.ui.ui_manager - INFO - Category button clicked: access_bypass
+2025-08-18 00:05:46 - src.app - INFO - Category selected: access_bypass
+2025-08-18 00:05:46 - src.payload_engine - INFO - Generating payloads - Category: access_bypass, Intensity: medium
+2025-08-18 00:05:46 - src.generators.base_generator.access_bypass - INFO - Initialized access_bypass generator
+2025-08-18 00:05:46 - src.generators.base_generator.access_bypass - INFO - Generating access bypass payloads - Intensity: medium
+2025-08-18 00:05:46 - src.generators.base_generator.access_bypass - INFO - Generated 60 payloads for access_bypass
+2025-08-18 00:05:46 - src.generators.base_generator.access_bypass - INFO - Intensity: medium
+2025-08-18 00:05:46 - src.generators.base_generator.access_bypass - INFO - Custom parameters provided: False
+2025-08-18 00:05:46 - src.payload_engine - INFO - Successfully generated 60 payloads in 0.00s
+2025-08-18 00:05:46 - src.ui.ui_manager - INFO - Updating results display with 60 payloads
+2025-08-18 00:05:46 - src.app - ERROR - Unexpected error generating payloads for access_bypass: 'NoneType' object has no attribute 'winfo_children'
+Traceback (most recent call last):
+  File "F:\Users\TOOL\src\app.py", line 109, in handle_category_selection
+    self.ui_manager.update_result_display(self.generated_payloads)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 502, in update_result_display
+    self._clear_results_efficiently()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 522, in _clear_results_efficiently
+    self._clear_copy_buttons()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 588, in _clear_copy_buttons
+    for widget in self.copy_buttons_frame.winfo_children():
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'winfo_children'
+2025-08-18 00:05:46 - src.ui.ui_manager - ERROR - Showing error dialog: Payload Generation Error - Unexpected error generating payloads for access_bypass: 'NoneType' object has no attribute 'winfo_children'
+2025-08-18 00:05:53 - src.ui.ui_manager - INFO - Category button clicked: broken_access_control
+2025-08-18 00:05:53 - src.app - INFO - Category selected: broken_access_control
+2025-08-18 00:05:53 - src.payload_engine - INFO - Generating payloads - Category: broken_access_control, Intensity: medium
+2025-08-18 00:05:53 - src.generators.base_generator.broken_access_control - INFO - Initialized broken_access_control generator
+2025-08-18 00:05:53 - src.generators.base_generator.broken_access_control - INFO - Generating broken access control payloads - Intensity: medium
+2025-08-18 00:05:53 - src.generators.base_generator.broken_access_control - INFO - Generated 40 payloads for broken_access_control
+2025-08-18 00:05:53 - src.generators.base_generator.broken_access_control - INFO - Intensity: medium
+2025-08-18 00:05:53 - src.generators.base_generator.broken_access_control - INFO - Custom parameters provided: False
+2025-08-18 00:05:53 - src.payload_engine - INFO - Successfully generated 40 payloads in 0.00s
+2025-08-18 00:05:53 - src.ui.ui_manager - INFO - Updating results display with 40 payloads
+2025-08-18 00:05:53 - src.app - ERROR - Unexpected error generating payloads for broken_access_control: 'NoneType' object has no attribute 'winfo_children'
+Traceback (most recent call last):
+  File "F:\Users\TOOL\src\app.py", line 109, in handle_category_selection
+    self.ui_manager.update_result_display(self.generated_payloads)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 502, in update_result_display
+    self._clear_results_efficiently()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 522, in _clear_results_efficiently
+    self._clear_copy_buttons()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Users\TOOL\src\ui\ui_manager.py", line 588, in _clear_copy_buttons
+    for widget in self.copy_buttons_frame.winfo_children():
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'winfo_children'
+2025-08-18 00:05:53 - src.ui.ui_manager - ERROR - Showing error dialog: Payload Generation Error - Unexpected error generating payloads for broken_access_control: 'NoneType' object has no attribute 'winfo_children'
+2025-08-18 00:05:57 - src.logging_config - INFO - ============================================================
+2025-08-18 00:05:57 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION TERMINATED
+2025-08-18 00:05:57 - src.logging_config - INFO - End time: 2025-08-18 00:05:57
+2025-08-18 00:05:57 - src.logging_config - INFO - ============================================================
+2025-08-18 00:09:46 - src.logging_config - INFO - Logging initialized - Level: INFO
+2025-08-18 00:09:46 - src.logging_config - INFO - Log file: logs\payload_generator.log
+2025-08-18 00:09:46 - src.logging_config - INFO - ============================================================
+2025-08-18 00:09:46 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION STARTED
+2025-08-18 00:09:46 - src.logging_config - INFO - Start time: 2025-08-18 00:09:46
+2025-08-18 00:09:46 - src.logging_config - INFO - Python version: 3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]
+2025-08-18 00:09:46 - src.logging_config - INFO - Working directory: F:\Users\TOOL
+2025-08-18 00:09:46 - src.logging_config - INFO - ============================================================
+2025-08-18 00:09:46 - src.app - INFO - Initializing Payload Generator Application
+2025-08-18 00:09:47 - src.payload_engine - INFO - Initializing Payload Engine
+2025-08-18 00:09:47 - src.payload_engine - INFO - Registered 6 payload generators
+2025-08-18 00:09:47 - src.payload_engine - INFO - Payload Engine initialized successfully
+2025-08-18 00:09:47 - src.app - INFO - Payload engine initialized
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - UI Manager initialized
+2025-08-18 00:09:47 - src.app - INFO - UI manager initialized
+2025-08-18 00:09:47 - src.app - INFO - Application initialized successfully
+2025-08-18 00:09:47 - src.app - INFO - Starting application
+2025-08-18 00:09:47 - src.app - INFO - Creating main interface
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Creating main interface layout
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Main interface created successfully
+2025-08-18 00:09:47 - src.app - INFO - Main interface created successfully
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Creating URL input section
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - URL input section created
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Creating category buttons
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Category buttons created
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Creating customization panel
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Customization panel created
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Creating results area
+2025-08-18 00:09:47 - src.ui.ui_manager - INFO - Results area created
+2025-08-18 00:09:56 - src.ui.ui_manager - INFO - Category button clicked: broken_access_control
+2025-08-18 00:09:56 - src.app - INFO - Category selected: broken_access_control
+2025-08-18 00:09:56 - src.payload_engine - INFO - Generating payloads - Category: broken_access_control, Intensity: medium
+2025-08-18 00:09:56 - src.generators.base_generator.broken_access_control - INFO - Initialized broken_access_control generator
+2025-08-18 00:09:56 - src.generators.base_generator.broken_access_control - INFO - Generating broken access control payloads - Intensity: medium
+2025-08-18 00:09:56 - src.generators.base_generator.broken_access_control - INFO - Generated 40 payloads for broken_access_control
+2025-08-18 00:09:56 - src.generators.base_generator.broken_access_control - INFO - Intensity: medium
+2025-08-18 00:09:56 - src.generators.base_generator.broken_access_control - INFO - Custom parameters provided: False
+2025-08-18 00:09:56 - src.payload_engine - INFO - Successfully generated 40 payloads in 0.01s
+2025-08-18 00:09:56 - src.ui.ui_manager - INFO - Updating results display with 40 payloads
+2025-08-18 00:09:56 - src.ui.ui_manager - INFO - Results display updated with pagination
+2025-08-18 00:09:56 - src.app - INFO - Generated 40 payloads for broken_access_control
+2025-08-18 00:09:59 - src.ui.ui_manager - INFO - Navigated to page 2
+2025-08-18 00:10:04 - src.ui.ui_manager - INFO - Changed payloads per page to 100
+2025-08-18 00:10:12 - src.logging_config - INFO - ============================================================
+2025-08-18 00:10:12 - src.logging_config - INFO - PAYLOAD GENERATOR APPLICATION TERMINATED
+2025-08-18 00:10:12 - src.logging_config - INFO - End time: 2025-08-18 00:10:12
+2025-08-18 00:10:12 - src.logging_config - INFO - ============================================================

@@ -1,0 +1,8 @@
+# Payload Generator Tool Dependencies
+# Python 3.7+ required
+
+# GUI Framework (built-in with Python)
+# tkinter - included with Python standard library
+
+# No external dependencies required for basic functionality
+# All required modules are part of Python standard library
